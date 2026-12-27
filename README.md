@@ -3,7 +3,7 @@ Hands-on lab demonstrating Windows file and directory management via GUI, Powers
 
 #### 1. Navigate to the Target Directory
 Opened Windows File Explorer (`This PC`) and navigated to the user's **Desktop** directory to establish a clean workspace.
-![Navigate to Desktop](screenshots/01-navigate-to-desktop.png)
+![Navigate to Desktop](screenshots/accessing_desktop.png)
 
 #### 2. Create a New Directory
 Right-clicked inside the empty `Desktop` workspace and selected **New > Folder** to initialize a new directory.
